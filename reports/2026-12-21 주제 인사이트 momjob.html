@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>알쓸몸잡 12월 21일 주제 인사이트</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* 한 단 보고서: 결론 → 숫자 카드 → 터진/바닥 표 → 구간 유지·시청자층 → 보정안 → 후속 주제 → 한계 */
+:root {
+  --bg: #f6f7f6; --surface: #ffffff; --fg: #1b2422; --muted: #4f5d59; --line: #d9e0dd;
+  --accent: #0e6b5c; --share: #9a3412; --keep: #1e40af; --search: #6d28d9; --bad: #9f1239;
+  --chip-share: #fde8dc; --chip-keep: #dde6fb; --chip-search: #ede9fe; --chip-bad: #fbe0e6;
+  --display: "Black Han Sans", "Apple SD Gothic Neo", sans-serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121816; --surface: #1a2220; --fg: #e4ece9; --muted: #95a6a1; --line: #2c3834;
+  --accent: #4fd1b5; --share: #fb923c; --keep: #93b4ff; --search: #c4b5fd; --bad: #fb7185;
+  --chip-share: #3a2416; --chip-keep: #1c2744; --chip-search: #2e1f4a; --chip-bad: #3b1822; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121816; --surface: #1a2220; --fg: #e4ece9; --muted: #95a6a1; --line: #2c3834;
+  --accent: #4fd1b5; --share: #fb923c; --keep: #93b4ff; --search: #c4b5fd; --bad: #fb7185;
+  --chip-share: #3a2416; --chip-keep: #1c2744; --chip-search: #2e1f4a; --chip-bad: #3b1822; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 15px/1.7 var(--body); margin: 0; padding-inline: 16px; padding-block: 32px 64px }
+main { max-width: 900px; margin: 0 auto; display: grid; gap: 40px }
+h1, h2 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0 }
+h1 { font-size: 2.05rem; line-height: 1.25 }
+h2 { font-size: 1.35rem; color: var(--accent) }
+section { display: grid; gap: 14px; min-width: 0 }
+p { margin: 0; max-width: 72ch }
+.eyebrow { font: 500 .78rem var(--mono); letter-spacing: .04em; color: var(--muted) }
+.lead { font-size: 1.08rem }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px }
+table { border-collapse: collapse; width: 100%; font-size: .88rem }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font-weight: 600; color: var(--muted); font-size: .78rem; white-space: nowrap }
+tr:last-child td { border-bottom: 0 }
+.n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap }
+.chip { display: inline-block; padding: 2px 9px; border-radius: 99px; font-size: .74rem; font-weight: 600; white-space: nowrap }
+.share { background: var(--chip-share); color: var(--share) }
+.keep { background: var(--chip-keep); color: var(--keep) }
+.search { background: var(--chip-search); color: var(--search) }
+.bad { background: var(--chip-bad); color: var(--bad) }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px }
+.fact b { display: block; font: 500 1.28rem var(--mono); font-variant-numeric: tabular-nums; margin-bottom: 2px }
+.fact span { color: var(--muted); font-size: .8rem; display: block; line-height: 1.4 }
+.bars { display: grid; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px }
+.bar-row { display: grid; grid-template-columns: 112px 1fr 56px; align-items: center; gap: 10px; font-size: .85rem }
+.bar-track { height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; display: flex }
+.bar-fill { height: 100%; background: var(--accent) }
+.bar-fill.muted { background: var(--muted); opacity: .55 }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 7px; max-width: 72ch }
+pre { margin: 0; padding: 14px; font: .8rem/1.65 var(--mono); white-space: pre-wrap; word-break: break-word }
+.del { color: var(--bad) } .add { color: var(--accent) }
+a { color: var(--accent) }
+.muted { color: var(--muted); font-size: .85rem }
+.callout { background: var(--surface); border-left: 3px solid var(--accent); border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0 8px 8px 0; padding: 12px 14px; font-size: .92rem }
+</style>
+</head>
+<body>
+<main>
+<header style="display:grid;gap:12px">
+  <div class="eyebrow">TOPIC INSIGHTS · momjob · 2026-12-21 · AUTO (YOUTUBE ONLY)</div>
+  <h1>유튜브 1천 뷰 천장을 깬 건 45~64세의 ‘매일 습관·내 몸 신호’와 90%대 완주율이다</h1>
+  <p class="lead">11월 초까지 모든 영상이 1,000회 언저리에서 멈췄던 유튜브에서 최근 28일 사이 4편이 5,600~39,900뷰로 천장을 뚫었다(아침 굶은 쓸개 39,937뷰·구독 405, 정액 색 24,788뷰·구독 123, 밥·반찬 순서 11,357뷰, 공중화장실 변기 휴지 5,625뷰). 네 편 모두 3초 상대 유지율 0.79~0.80, 평균 시청 비율 86~101%, 45세 이상 시청 비중 78.5~87.7%로 결이 같다. 가중치는 <code>trend 25→23 · fresh 15→17</code>로 소폭 옮기고, 최근 5점 남발을 막기 위해 <code>trends.md</code>의 호기심 점수 예시를 2026-12 유튜브 실적과 바닥 사례로 갈아 끼운다.</p>
+  <div class="facts">
+    <div class="fact"><b>149,008</b><span>최근 28일 유튜브 조회 (69편 · 전기 대비 ×2.5)</span></div>
+    <div class="fact"><b>39,937</b><span>최고 조회 (쓸개 · 중앙값 1,134의 ×35.2)</span></div>
+    <div class="fact"><b>67.6%</b><span>45세 이상 시청 비중 (직전 28일 47.6% → +20.0%p)</span></div>
+    <div class="fact"><b>+718</b><span>최근 28일 구독 순증 (10월 108 · 11월 초 87)</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>터진 영상과 바닥 영상 (최근 28일)</h2>
+  <p class="muted">2026-11-23 이후 업로드 69편(집계 기준). 유튜브 조회 중앙값 1,134, 계속 시청 중앙값 53.4%, 평균 시청 중앙값 66.8%. 중앙값의 3배(3,402뷰)를 넘은 5편과 성과 순위 바닥 5편을 나란히 놓았다. 이번 자동 실행에서는 인스타그램 로그인이 풀려 유튜브 숫자만 실었다.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>영상</th><th class="n">유튜브 조회</th><th class="n">중앙값 대비</th><th class="n">계속 시청</th><th class="n">평균 시청</th><th class="n">공유</th><th class="n">구독</th><th class="n">45세+</th><th>갈래</th></tr></thead>
+    <tbody>
+      <tr><td>아침 굶고 점심부터 먹는 날, 쓸개는 뭘 하고 있지?</td><td class="n">39,937</td><td class="n">×35.2</td><td class="n">56.8%</td><td class="n">101.2%</td><td class="n">966</td><td class="n">405</td><td class="n">84.2%</td><td><span class="chip share">주제·공유</span> <span class="chip keep">완주·구독</span></td></tr>
+      <tr><td>정액은 왜 어떤 날 뽀얗고 어떤 날 누렇지?</td><td class="n">24,788</td><td class="n">×21.9</td><td class="n">63.0%</td><td class="n">93.2%</td><td class="n">72</td><td class="n">123</td><td class="n">87.7%</td><td><span class="chip keep">내 몸 신호·유지</span></td></tr>
+      <tr><td>밥 먼저냐 반찬 먼저냐, 핏속에선 뭐가 달라?</td><td class="n">11,357</td><td class="n">×10.0</td><td class="n">54.6%</td><td class="n">99.4%</td><td class="n">176</td><td class="n">37</td><td class="n">86.7%</td><td><span class="chip share">주제·공유</span> <span class="chip keep">완주</span></td></tr>
+      <tr><td>공중화장실 변기, 휴지 안 깔고 앉아도 될까?</td><td class="n">5,625</td><td class="n">×5.0</td><td class="n">58.9%</td><td class="n">86.0%</td><td class="n">48</td><td class="n">22</td><td class="n">78.5%</td><td><span class="chip keep">일상 습관·유지</span></td></tr>
+      <tr><td>입술만 닿아도 될 텐데, 키스할 땐 왜 침까지 섞지?</td><td class="n">4,039</td><td class="n">×3.6</td><td class="n">50.8%</td><td class="n">45.7%</td><td class="n">1</td><td class="n">1</td><td class="n">38.4%</td><td><span class="chip search">검색 유입 74%</span></td></tr>
+    </tbody>
+    <tbody>
+      <tr><th colspan="9">바닥 5편 (최근 28일, 7일 이상 경과한 영상 중 유튜브 성과 순위 하위)</th></tr>
+      <tr><td>푹 잤는데 꿈 많이 꾼 날은 왜 녹초야?</td><td class="n">32</td><td class="n">×0.03</td><td class="n">43.8%</td><td class="n">68.0%</td><td class="n">0</td><td class="n">0</td><td class="n">—</td><td><span class="chip bad">피드 미노출·curious 5</span></td></tr>
+      <tr><td>파인애플 먹으면 정액 맛도 달아질 수 있다?</td><td class="n">438</td><td class="n">×0.4</td><td class="n">35.8%</td><td class="n">54.8%</td><td class="n">2</td><td class="n">0</td><td class="n">—</td><td><span class="chip bad">뜬소문 검증·curious 5</span></td></tr>
+      <tr><td>흥분하면 남자 고환은 쪼그라들까 커질까?</td><td class="n">558</td><td class="n">×0.5</td><td class="n">36.7%</td><td class="n">54.4%</td><td class="n">0</td><td class="n">2</td><td class="n">—</td><td><span class="chip bad">초점 흐림·3초 0.33</span></td></tr>
+      <tr><td>눈 밑 떨림, 정말 마그네슘이 모자라서라고?</td><td class="n">205</td><td class="n">×0.2</td><td class="n">42.9%</td><td class="n">90.8%</td><td class="n">5</td><td class="n">3</td><td class="n">—</td><td><span class="chip bad">흔한 상식·curious 5</span></td></tr>
+      <tr><td>점심과 밤 10시, 같은 밥인데 몸속에선 뭐가 달라?</td><td class="n">75</td><td class="n">×0.07</td><td class="n">45.3%</td><td class="n">67.0%</td><td class="n">0</td><td class="n">1</td><td class="n">—</td><td><span class="chip bad">모호한 비교·curious 5</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>왜 터졌나 · 구간 유지와 시청자층 변화</h2>
+  <ul>
+    <li><b>천장을 깬 4편의 공식은 ‘초반 3초 상대 유지 0.79~0.80 + 90%대 완주’다.</b> 10월 중앙값 계속 시청 44.8%가 수수께끼 훅(“여기 ~가 있습니다”)·clean 레이아웃 정착 뒤 최근 28일 53.4%까지 올랐다. 그중 쓸개(101.2%)·밥 먼저(99.4%)·정액 색(93.2%)·변기 휴지(86.0%) 4편은 87~89초 영상인데도 끝부분(90% 지점)까지 0.67~0.83이 남아 Shorts 피드(90.6~97.1%)를 길게 탔다.</li>
+    <li><b>같은 돌파 안에서도 두 갈래가 뚜렷하다.</b> <b>쓸개</b>(여성 73.6%, 공유 966·2.42%, 구독 405)와 <b>밥 먼저</b>(여성 64.5%, 공유 176·1.55%)는 매일 하는 식습관이 장기·혈당에 미치는 반전으로 가족에게 보내는 <b>공유+구독형</b>이다. 반면 <b>정액 색</b>(남성 92.4%, 계속 시청 63.0%, 공유 0.29%, 구독 123)은 남에게 묻기 민망한 내 몸 신호를 혼자 끝까지 보고 구독하는 <b>유지형</b>이다.</li>
+    <li><b>5위 ‘키스 침’(4,039뷰)은 피드 돌파가 아니라 검색 유입 착시다.</b> Shorts 피드는 23.0%에 불과하고 <b>유튜브 검색이 74.4%</b>였다. 3초 상대 유지율 0.32, 평균 시청 45.7%, 공유 1회·구독 1명에 그쳤다. ‘사정 직전 참은 정액’(검색 32.9%)과 ‘사정 안 하고 몇 달’(검색 13.9%)도 비슷한 검색 꼬리가 붙었다.</li>
+    <li><b>같은 민망한 소재라도 갈렸다.</b> 직접 보고 걱정되는 신호인 ‘정액 색’(계속 시청 63.0%, 3초 상대 0.80)은 2.5만 뷰까지 갔지만, 뜬소문 검증인 ‘파인애플 정액 맛’(계속 시청 35.8%, 438뷰)과 추측성 물음인 ‘흥분 고환 크기’(36.7%, 3초 상대 0.33, 558뷰)는 초반에 바로 쓸려 나갔다.</li>
+    <li><b>시청자층이 45세 이상으로 크게 쏠렸다.</b> 직전 28일(10/24~11/20) 47.6%였던 45세 이상 비중이 최근 28일(11/21~12/18) <b>67.6%</b>(+20.0%p)로 뛰었고, 특히 55~64세가 15.1% → 26.8%로 급증했다. 피드 돌파 4편은 모두 45세 이상이 <b>78.5~87.7%</b>다. 유튜브에서는 중장년층이 매일 겪는 식사·배변·위생·몸 신호를 정확히 건드릴 때 폭발한다.</li>
+  </ul>
+
+  <div class="bars">
+    <div class="eyebrow">유튜브 시청자 연령대 변화 (45세 이상 47.6% → 67.6%)</div>
+    <div class="bar-row"><span>직전 28일<br><small class="muted">10/24~11/20</small></span><div class="bar-track"><div class="bar-fill" style="width:47.6%" title="45세 이상 47.6%"></div><div class="bar-fill muted" style="width:52.4%" title="44세 이하 52.3%"></div></div><span class="n">47.6%</span></div>
+    <div class="bar-row"><span>최근 28일<br><small class="muted">11/21~12/18</small></span><div class="bar-track"><div class="bar-fill" style="width:67.6%" title="45세 이상 67.6%"></div><div class="bar-fill muted" style="width:32.4%" title="44세 이하 32.5%"></div></div><span class="n"><b>67.6%</b></span></div>
+    <p class="muted">진한 막대 = 45세 이상(45~54세 34.2% · 55~64세 26.8% · 65세+ 6.6%), 연한 막대 = 44세 이하(32.5%). 성별은 남성 58.1% → 54.7%, 여성 41.8% → 45.4%.</p>
+  </div>
+
+  <div class="scroll"><table>
+    <thead><tr><th>유튜브 구간 유지·유입 (video)</th><th class="n">길이</th><th class="n">조회</th><th class="n">계속</th><th class="n">평균</th><th class="n">3초(상대)</th><th class="n">10초(상대)</th><th class="n">50%</th><th class="n">90%</th><th class="n">Shorts</th><th class="n">검색</th></tr></thead>
+    <tbody>
+      <tr><td>아침 굶고 쓸개 (HIT 1)</td><td class="n">87초</td><td class="n">39,937</td><td class="n">56.8%</td><td class="n">101.2%</td><td class="n">1.43 (0.79)</td><td class="n">1.25 (0.80)</td><td class="n">1.02</td><td class="n">0.83</td><td class="n">97.1%</td><td class="n">1.0%</td></tr>
+      <tr><td>정액 색 변화 (HIT 2)</td><td class="n">87초</td><td class="n">24,788</td><td class="n">63.0%</td><td class="n">93.2%</td><td class="n">1.25 (0.80)</td><td class="n">1.10 (0.81)</td><td class="n">0.93</td><td class="n">0.82</td><td class="n">91.9%</td><td class="n">3.0%</td></tr>
+      <tr><td>밥 먼저 반찬 먼저 (HIT 3)</td><td class="n">89초</td><td class="n">11,357</td><td class="n">54.6%</td><td class="n">99.4%</td><td class="n">1.40 (0.79)</td><td class="n">1.23 (0.78)</td><td class="n">1.01</td><td class="n">0.80</td><td class="n">95.4%</td><td class="n">1.9%</td></tr>
+      <tr><td>공중화장실 변기 휴지 (HIT 4)</td><td class="n">88초</td><td class="n">5,625</td><td class="n">58.9%</td><td class="n">86.0%</td><td class="n">1.22 (0.79)</td><td class="n">1.09 (0.77)</td><td class="n">0.83</td><td class="n">0.67</td><td class="n">90.6%</td><td class="n">3.5%</td></tr>
+      <tr><td>키스할 때 침 섞는 이유 (HIT 5)</td><td class="n">86초</td><td class="n">4,039</td><td class="n">50.8%</td><td class="n">45.7%</td><td class="n">1.00 (0.32)</td><td class="n">0.83 (0.27)</td><td class="n">0.48</td><td class="n">0.22</td><td class="n">23.0%</td><td class="n"><b>74.4%</b></td></tr>
+      <tr><td>사정 직전 참은 정액 (TOP 6)</td><td class="n">85초</td><td class="n">1,770</td><td class="n">51.1%</td><td class="n">77.7%</td><td class="n">1.10 (0.61)</td><td class="n">0.96 (0.62)</td><td class="n">0.80</td><td class="n">0.61</td><td class="n">58.0%</td><td class="n">32.9%</td></tr>
+      <tr><td>사정 안 하고 몇 달 (TOP 7)</td><td class="n">87초</td><td class="n">1,751</td><td class="n">45.5%</td><td class="n">73.2%</td><td class="n">1.15 (0.59)</td><td class="n">0.92 (0.56)</td><td class="n">0.75</td><td class="n">0.58</td><td class="n">80.1%</td><td class="n">13.9%</td></tr>
+      <tr><td>속옷 벗고 자는 습관 (TOP 8)</td><td class="n">86초</td><td class="n">1,577</td><td class="n">60.9%</td><td class="n">65.3%</td><td class="n">1.15 (0.57)</td><td class="n">0.97 (0.54)</td><td class="n">0.60</td><td class="n">0.43</td><td class="n">88.8%</td><td class="n">6.2%</td></tr>
+      <tr><td>꿈 많이 꾼 날 녹초 (바닥 1)</td><td class="n">89초</td><td class="n">32</td><td class="n">43.8%</td><td class="n">68.0%</td><td class="n">1.07 (0.49)</td><td class="n">0.71 (0.30)</td><td class="n">0.64</td><td class="n">0.64</td><td class="n">15.6%</td><td class="n">18.8%</td></tr>
+      <tr><td>파인애플 정액 맛 (바닥 2)</td><td class="n">88초</td><td class="n">438</td><td class="n">35.8%</td><td class="n">54.8%</td><td class="n">1.15 (0.46)</td><td class="n">0.83 (0.46)</td><td class="n">0.51</td><td class="n">0.47</td><td class="n">91.6%</td><td class="n">2.7%</td></tr>
+      <tr><td>흥분 고환 크기 (바닥 3)</td><td class="n">88초</td><td class="n">558</td><td class="n">36.7%</td><td class="n">54.4%</td><td class="n">1.02 (0.33)</td><td class="n">0.84 (0.29)</td><td class="n">0.52</td><td class="n">0.39</td><td class="n">84.1%</td><td class="n">12.9%</td></tr>
+      <tr><td>눈 밑 떨림 마그네슘 (바닥 4)</td><td class="n">89초</td><td class="n">205</td><td class="n">42.9%</td><td class="n">90.8%</td><td class="n">1.36 (0.68)</td><td class="n">1.16 (0.69)</td><td class="n">0.94</td><td class="n">0.65</td><td class="n">56.1%</td><td class="n">1.5%</td></tr>
+      <tr><td>점심과 밤 10시 밥 (바닥 5)</td><td class="n">89초</td><td class="n">75</td><td class="n">45.3%</td><td class="n">67.0%</td><td class="n">1.21 (0.57)</td><td class="n">0.97 (0.52)</td><td class="n">0.65</td><td class="n">0.44</td><td class="n">58.7%</td><td class="n">0.0%</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>링크로 받은 영상</h2>
+  <p class="muted">이번 주간 자동 실행(<code>--auto</code>)에는 별도로 분석할 외부·내부 링크가 없었다.</p>
+</section>
+
+<section>
+  <h2>축별 상관과 가중치 (지금 → 제안)</h2>
+  <p class="muted">추천 점수가 붙은 7일 이상 경과 영상 180편(축별 180~204편)의 스피어만 순위 상관(ρ). 추천 10개 중 사람이 고른 영상에만 점수가 있으므로 ‘고른 것 안에서’의 신호다. 이번 계산은 유튜브 성과만 반영됐다.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>축</th><th class="n">표본 n</th><th class="n">유튜브 ρ</th><th class="n">인스타 ρ</th><th class="n">지금</th><th class="n">제안</th><th>판단</th></tr></thead>
+    <tbody>
+      <tr><td>trend 화제성</td><td class="n">188</td><td class="n">−0.037</td><td class="n">—</td><td class="n">25</td><td class="n"><b>23</b></td><td>−2 (가장 약한 축에서 이동)</td></tr>
+      <tr><td>curious 호기심</td><td class="n">180</td><td class="n">0.018</td><td class="n">—</td><td class="n">30</td><td class="n">30</td><td>유지 (|ρ| &lt; 0.2)</td></tr>
+      <tr><td>fit 제작 적합도</td><td class="n">204</td><td class="n">0.125</td><td class="n">—</td><td class="n">20</td><td class="n">20</td><td>고정 (문지기 축)</td></tr>
+      <tr><td>fresh 차별화</td><td class="n">204</td><td class="n">0.205</td><td class="n">—</td><td class="n">15</td><td class="n"><b>17</b></td><td>+2 (|ρ| ≥ 0.2 양의 상관)</td></tr>
+      <tr><td>safe 안전성</td><td class="n">204</td><td class="n">0.225</td><td class="n">—</td><td class="n">10</td><td class="n">10</td><td>고정 (문지기 축)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout">
+    <b>점수 상향 평준화(인플레이션) 진단:</b> 11월 규칙 보정 이후 최근 28일 69편의 점수는 <code>safe</code> 69/69·<code>fit</code> 66/69·<code>fresh</code> 60/69·<code>curious</code> 57/69가 모두 5점이다. <code>curious</code> 상관이 0.018에 머문 것도 최근 바닥 5편(꿈 녹초·파인애플·흥분 고환·눈 밑 떨림·밤 10시 밥)에 모두 호기심 5점을 매겼기 때문이다. 가중치 소폭 조정과 함께 <code>trends.md</code>의 1~2점 바닥 예시를 최근 5점 오판 사례로 교체해 채점 눈높이를 다시 잡는다.
+  </div>
+  <pre class="scroll"><span class="del">- weights = { trend = 25, curious = 30, fit = 20, fresh = 15, safe = 10 }</span>
+<span class="add">+ weights = { trend = 23, curious = 30, fit = 20, fresh = 17, safe = 10 }</span></pre>
+</section>
+
+<section>
+  <h2>trends.md 바꿀 줄</h2>
+  <pre class="scroll"><span class="add">+ - 유튜브 조회·구독을 끄는 축은 매일 하는 식사·배변·위생 습관과 내 몸에서 직접 본 색·모양 변화다(아침 굶은 쓸개 4.0만·구독 405, 정액 색 변화 2.5만·구독 123, 밥·반찬 순서 1.1만, 변기 휴지 5.6천). 같은 민망한 소재라도 뜬소문 검증(파인애플 정액 맛 438뷰)이나 추측성 물음(흥분 고환 크기 558뷰)은 계속 시청이 36~37%로 떨어졌다.</span>
+
+<span class="del">- ## 호기심 점수 예시(우리 채널 실적, 2026-11 인스타·유튜브. 그대로 다시 고르지 않는다)</span>
+<span class="add">+ ## 호기심 점수 예시(우리 채널 실적, 2026-12 유튜브·기존 인스타. 그대로 다시 고르지 않는다)</span>
+
+<span class="del">- - 5: 찬바람만 불면 젖꼭지는 왜 혼자 서(인스타 공유 20.5%), 방귀인지 똥인지 엉덩이는 어떻게 알까(공유 9.9%), 전기장판 켜고 푹 잔 것 같은데 왜 더 찌뿌둥할까(인스타 조회 66만, 유튜브 계속 시청함 59%), 오늘따라 가늘게 나온 똥 굵기는 어디서 정해져(8.2만, 공유 8.1%), 10초 키스에 세균 몇 마리 주고받나(5.8만, 공유 5.7%)</span>
+<span class="add">+ - 5: 아침 굶고 점심부터 먹는 날, 쓸개는 뭘 하고 있지?(유튜브 조회 4.0만·평균 시청 101%·구독 405), 정액은 왜 어떤 날 뽀얗고 어떤 날 누렇지?(유튜브 2.5만·계속 시청 63%·평균 시청 93%), 밥 먼저냐 반찬 먼저냐, 핏속에선 뭐가 달라?(유튜브 1.1만·평균 시청 99%), 찬바람만 불면 젖꼭지는 왜 혼자 서(인스타 공유 20.5%)</span>
+
+<span class="del">- - 1~2: 음주측정기는 입김으로 뭘 재나(공유 0%, 호기심 4점), 라식으로 시력 되찾으면 노안은 비켜 갈까(0%, 5점), 갓난아기는 왜 밤낮이 거꾸로일까(0%, 4점), 결혼하면 생리통 낫는다는 말 근거 있어(0.3%), 열날 때 이불 덮고 땀 빼면 열이 내려(0%)</span>
+<span class="add">+ - 1~2: 파인애플 먹으면 정액 맛도 달아질 수 있다?(유튜브 438뷰·계속 시청 36%, 호기심 5점), 눈 밑 떨림, 정말 마그네슘이 모자라서라고?(유튜브 205뷰·계속 시청 43%, 호기심 5점), 푹 잤는데 꿈 많이 꾼 날은 왜 녹초야?(유튜브 32뷰·계속 시청 44%, 호기심 5점), 눈 밑에 콕 박힌 하얀 좁쌀의 정체는?(유튜브 77뷰·계속 시청 35%, 호기심 4점)</span></pre>
+  <p class="muted">fit·safe 규칙과 금지 주제 규칙은 건드리지 않았다. 5점 예시는 이번 달 유튜브 돌파 3편과 기존 인스타 공유 1위 1편으로, 1~2점 예시는 최근 호기심 4~5점을 받고도 바닥에 머문 4편으로 압축했다.</p>
+</section>
+
+<section>
+  <h2>후속 주제 7개</h2>
+  <p class="muted">지금까지 만든 영상과 추천받은 주제 2,916개를 모두 대조해 중복·유사 물음을 뺐다. 분야당 1개(한도 2), 터진 영상 하나당 최대 2개까지만 옮겼으며, 7개 모두 PubMed·NIH 공식 학술 자료로 핵심 원리를 확인했다.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>주제 (물음 꼴)</th><th>옮긴 반응</th><th>갈래</th><th>근거 출처</th></tr></thead>
+    <tbody>
+      <tr><td>변기 뚜껑 열고 물 내리면, 눈에 안 보이는 물방울은 화장실 어디까지 튈까?</td><td><b>공중화장실 변기 휴지</b> — 매일 하는 화장실 습관의 찝찝한 진짜 모습(“뚜껑 닫고 내려!” 가족 공유)</td><td><span class="chip share">공유형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/36481924/">Crimaldi et al. 2022, Scientific Reports</a> · 초속 2m 이상, 8초 만에 높이 1.5m까지 에어로졸 상승</td></tr>
+      <tr><td>변기에서 숨 참고 힘 꽉 줄 때, 배 속 압력이 심장을 어떻게 누르길래 눈앞이 핑 돌까?</td><td><b>아침 굶은 쓸개</b> — 매일 무심코 하는 습관인데 45~64세 몸속 장기·혈관에 큰 부담이 되는 반전</td><td><span class="chip keep">유지형</span></td><td><a href="https://www.ncbi.nlm.nih.gov/books/NBK537248/">Srivastav et al., StatPearls (Valsalva Maneuver)</a> · 흉강 내압 급상승 → 정맥환류 급감·미주신경 반사</td></tr>
+      <tr><td>양치도 했는데 아침을 굶거나 오래 안 먹으면, 왜 입에서 톡 쏘는 이상한 냄새가 날까?</td><td><b>아침 굶은 쓸개</b> — 아침 거르기 습관 × 지방 분해 산물이 폐를 거쳐 날숨으로 올라오는 뜻밖의 경로</td><td><span class="chip keep">유지형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/26524104/">Anderson 2015, Obesity (NIH)</a> · 공복 케톤체(아세톤)가 폐포를 넘어 날숨 배출 + 침 분비 감소</td></tr>
+      <tr><td>배나 겨드랑이에 있는 평범한 점인 줄 알았는데, 알고 보니 ‘세 번째 젖꼭지’일 수 있다고?</td><td><b>정액 색·찬바람 젖꼭지</b> — 내 몸의 흔적을 지금 당장 확인해 보고 친구에게 보내는 민망·충격 자가 점검</td><td><span class="chip share">공유형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/24716395/">Galli-Tsinopoulou 2014, Pediatr Endocrinol Rev</a> · 배아 유선능선 퇴화 실패(다유두증), 인구 0.2~6%</td></tr>
+      <tr><td>침팬지와 고릴라는 납작한데, 왜 유독 사람 엉덩이만 이렇게 크고 볼록할까?</td><td><b>정액 색·방귀똥</b> — 민망하고 웃긴 신체 부위의 뜻밖의 몸속 원리(“지방 덩어리가 아니라 달리기 엔진”)</td><td><span class="chip share">공유형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/16709916/">Lieberman et al. 2006, J Exp Biol</a> · 걸을 땐 거의 쉬고, 뛸 때 상체 쏠림을 잡아 주는 대둔근 진화</td></tr>
+      <tr><td>옆 사람은 잠 못 자는데, 왜 코 고는 본인은 자기 우렁찬 코골이 소리에 안 깰까?</td><td><b>밥 먼저 반찬 먼저</b> — 가족·배우자가 매일 겪으며 “진짜 왜 안 깨?” 공감하고 바로 보내는 뇌 원리</td><td><span class="chip share">공유형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/20692606/">Dang-Vu et al. 2010, Current Biology</a> · 수면 방추와 시상의 청각 게이팅이 규칙적 소음을 차단</td></tr>
+      <tr><td>개나 원숭이는 밥 먹다 잘 안 걸리는데, 왜 유독 사람만 목구멍에 음식이 잘 걸릴까?</td><td><b>밥 먼저 반찬 먼저</b> — 매일 삼키는 목구멍 속 진화 반전(“말을 얻는 대가로 숨길과 밥길이 교차”)</td><td><span class="chip keep">유지형</span></td><td><a href="https://pubmed.ncbi.nlm.nih.gov/10859570/">Fitch 2000, Trends Cogn Sci</a> · 언어 발성을 위한 후두 하강으로 기도와 식도가 교차하는 해부 구조</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">분야 분포: 위생·심혈관·대사·발생학·근골격·수면·호흡 각 1개. 반응 출처: 아침 굶은 쓸개 2, 정액 색 2, 밥 먼저 반찬 먼저 2, 공중화장실 변기 휴지 1.</p>
+</section>
+
+<section>
+  <h2>한계</h2>
+  <ul>
+    <li><b>인스타그램 미수집:</b> 주간 자동 실행(<code>--auto</code>) 시점의 프로젝트 Chrome(<code>.secrets/flow-chrome</code>)에서 인스타그램 로그인이 풀려 있었고 별도 <code>.secrets/chrome</code> 프로필도 없어 인스타 릴스 숫자를 읽지 못했다. 이번 상관·가중치·바닥 판정은 유튜브 데이터만 반영됐다.</li>
+    <li><b>표본과 ‘고른 것 안의 신호’:</b> 업로드 225편 중 유튜브 집계 223편, 7일 이상 경과 220편, 추천 점수가 붙은 영상은 180편(축별 180~204편)이다. 점수는 추천 10개 중 사람이 고른 영상에만 있으므로 고르지 않은 주제의 성과는 알 수 없다.</li>
+    <li><b>최근 점수 인플레이션:</b> 최근 28일 영상 대부분이 <code>curious</code>·<code>fit</code>·<code>fresh</code>·<code>safe</code>에서 5점을 받아, 최근 구간 안에서는 점수만으로 우열을 가리기 어려웠다. 전체 상관(<code>fresh</code> 0.205, <code>safe</code> 0.225)은 10월 초기 비인체 주제와 최근 인체 주제의 격차가 크게 작용했다.</li>
+    <li><b>최근 7일 제외:</b> 2026-12-14 이후 업로드 영상(예: ‘사정할 때 정액, 첫 방울과 끝 방울은 같을까?’ 17뷰)은 집계·성장 중이라 상관 계산과 바닥 판정에서 제외했다.</li>
+  </ul>
+</section>
+</main>
+</body>
+</html>
